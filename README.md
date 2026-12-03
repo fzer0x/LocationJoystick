@@ -9,7 +9,7 @@
 [![Xposed API](https://img.shields.io/badge/Xposed%20API-102-6f42c1?style=for-the-badge)](https://github.com/fzer0x/LocationJoystick_V4/releases)
 [![Telegram](https://img.shields.io/badge/Join%20Community-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+LTsF8mOwkRE3YzYy)
 
-[English](#english) · [中文](#中文) · [Releases](https://github.com/fzer0x/LocationJoystick_V4/releases) · [Changelog](changelog.md)
+[English](#english) · [中文](#中文) · [Releases](https://github.com/fzer0x/LocationJoystick/releases) · [Changelog](changelog.md)
 
 <br/>
 
