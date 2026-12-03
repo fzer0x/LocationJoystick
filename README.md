@@ -1,6 +1,6 @@
 <div align="center">
 
-# Location Joystick (v4.3.0)
+# Location Joystick
 
 **High-Performance Location & Environment Simulation for Android**
 
