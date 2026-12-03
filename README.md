@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="https://github.com/fzer0x/LocationJoystick/blob/main/screenshot3.jpg?raw=true" alt="Location Joystick Screenshot" width="320" />
+<img src="https://github.com/fzer0x/LocationJoystick/blob/main/screenshot.jpg?raw=true" alt="Location Joystick Screenshot" width="320" />
 
 </div>
 
