@@ -1,6 +1,27 @@
-# Release Notes — LocationJoystick (v5.0.0)
+# Release Notes — LocationJoystick (v5.0.1)
 
-Major generation release combining a ground-up **"Obsidian Telemetry"** visual redesign, custom bundled typography, a new adaptive launcher icon, realistic road routing, overlay HUD upgrades, environmental sensor coupling, hardened end-to-end security, and a next-generation **Xposed API 102** simulation engine.
+Precision maintenance and hardening release following **v5.0.0**, focused on full physical & protocol coherence across GNSS/NMEA, Wi-Fi, cellular, and inertial sensors, stricter role-based access control, cleaner privacy boundaries, and real-time telemetry stability.
+
+---
+
+## 🚀 Version 5.0.1
+
+### GNSS, NMEA, Wi-Fi & Cellular Coherence
+- **Expanded 300 km/h Max Velocity Limit**: Raised the maximum adjustable joystick velocity limit from 100 km/h up to **300 km/h** across the floating overlay HUD, settings sliders, quick preset bar (**5 · 18 · 50 · 100 · 300 km/h**), and core Xposed kinematics pipeline (up to 100 m/s / 360 km/h) without speed capping.
+- **Native C++ & Google Maps Compass Alignment**: Implemented in-memory `Location` field mutation, Parcel serialization hooks, and `LocationCallback` / `LocationResult` interception along with support for `TYPE_GEOMAGNETIC_ROTATION_VECTOR` and uncalibrated magnetic sensors, ensuring native NDK C++ engines in Google Maps seamlessly orient the map camera and direction cone to the live movement bearing.
+- **Multi-Constellation GNSS & NMEA 0183 Precision**: Upgraded simulated satellite geometry to a realistic multi-constellation fix (GPS, Galileo, and GLONASS with constellation-accurate carrier frequencies and thermal signal variation), synchronized active fix counts, corrected UTC centisecond formatting, added realistic geoid separation, and extended full sentence coverage across position and velocity streams.
+- **Coherent Wi-Fi RF Environment**: Replaced empty Wi-Fi scan responses with location-anchored, non-colliding locally administered 2.4/5 GHz access point profiles and masked active connection identifiers to prevent physical network leakage.
+- **3GPP Cellular Alignment**: Added region-aware carrier and country alignment paired with compliant LTE serving/neighbor cell telemetry and asynchronous cell-update callbacks.
+- **Continuous Compass, Quaternion & Location Coherence**: Extended unit-normalized rotation alignment so compass and magnetometer streams remain mutually consistent while stationary and moving, disabled artificial step impulses at vehicle speeds, and ensured complete location accuracy and timestamp metadata across all providers.
+
+### Stability, Live Telemetry & Operations
+- **Constant Live Speed & Heading Readouts**: Eliminated intermittent `0.0 km/h` flickering in live telemetry and motion streams during high-frequency joystick and route updates.
+- **Role-Based Access Hardening**: Enforced strict fail-closed role resolution across navigation, account switching, and admin views so administrative controls remain exclusively visible to verified administrators.
+- **API Monitor & Cloud Efficiency**: Refined the API Rate-Limit Monitor status presentation (`BEREIT / OPTIMAL (200 OK)` with real-time local updates), added native **Vector** framework detection, and introduced batched telemetry synchronization with server-side aggregation counts to minimize backend load.
+
+### Privacy & Build Hardening
+- **Zero Advertising / Tracking Permissions**: Removed unused analytics dependencies and all transitive advertising-ID and install-referrer permissions from the release manifest, reducing APK size by ~1.6 MB.
+- **Release Diagnostics Sanitization**: Disabled verbose debug trace persistence in release builds and ensured identifiers remain anonymized in local logs.
 
 ---
 
@@ -33,4 +54,4 @@ Major generation release combining a ground-up **"Obsidian Telemetry"** visual r
 - **Hardened Storage & Metadata Sanitization**: Encrypted local credential storage with backup exclusion, isolated configuration boundaries, and automatic stripping of mock indicators and provider metadata extras across outgoing location updates.
 - **Backend & Access Hardening**: Tightened server-side authorization rules, role guards, presence privacy isolation, and moderation audit integrity.
 
-> **Upgrade Note:** Please activate all necassary packages in LSposded scope and do a one-time device reboot is recommended after updating to **v5.0.0** so the updated system-level pipeline initializes cleanly.
+> **Upgrade Note:** Please ensure all required packages are active in your LSPosed / Vector scope and perform a one-time device reboot after updating so the system-level pipeline initializes cleanly.
