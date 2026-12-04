@@ -4,9 +4,9 @@
 
 **High-Performance Location & Environment Simulation for Android**
 
-[![Latest Release](https://img.shields.io/github/v/release/fzer0x/LocationJoystick_V4?label=Latest%20Release&style=for-the-badge&color=2ea44f)](https://github.com/fzer0x/LocationJoystick_V4/releases)
-[![Android](https://img.shields.io/badge/Android-9%20%E2%80%93%2016%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/fzer0x/LocationJoystick_V4/releases)
-[![Xposed API](https://img.shields.io/badge/Xposed%20API-102-6f42c1?style=for-the-badge)](https://github.com/fzer0x/LocationJoystick_V4/releases)
+[![Latest Release](https://img.shields.io/github/v/release/fzer0x/LocationJoystick?label=Latest%20Release&style=for-the-badge&color=2ea44f)](https://github.com/fzer0x/LocationJoystick/releases)
+[![Android](https://img.shields.io/badge/Android-9%20%E2%80%93%2016%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/fzer0x/LocationJoystick/releases)
+[![Xposed API](https://img.shields.io/badge/Xposed%20API-102-6f42c1?style=for-the-badge)](https://github.com/fzer0x/LocationJoystick/releases)
 [![Telegram](https://img.shields.io/badge/Join%20Community-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+LTsF8mOwkRE3YzYy)
 
 [English](#english) · [中文](#中文) · [Releases](https://github.com/fzer0x/LocationJoystick/releases) · [Changelog](changelog.md)
@@ -60,7 +60,7 @@
 ### Installation & Setup
 
 #### Option A: Xposed Mode (Recommended)
-1. Download and install the latest APK from [GitHub Releases](https://github.com/fzer0x/LocationJoystick_V4/releases).
+1. Download and install the latest APK from [GitHub Releases](https://github.com/fzer0x/LocationJoystick/releases).
 2. Open your Xposed Manager (API 102, e.g. **Vector**).
 3. Enable the **Location Joystick** module.
 4. Configure the module scope:
@@ -71,7 +71,7 @@
 6. Open **Location Joystick** and grant the requested permissions (*Display over other apps* and *Location*).
 
 #### Option B: No-Root Mode (Mock Location)
-1. Install the APK from [GitHub Releases](https://github.com/fzer0x/LocationJoystick_V4/releases).
+1. Install the APK from [GitHub Releases](https://github.com/fzer0x/LocationJoystick/releases).
 2. Enable **Developer Options** on your Android device.
 3. Go to **Select mock location app** and choose **Location Joystick**.
 4. Open **Location Joystick**, enable **Mock Location Mode** in Settings, and grant the required permissions.
@@ -149,7 +149,7 @@ See the [LICENSE](LICENSE) file for license details.
 ### 安装与配置
 
 #### 方式一：Xposed 模式（推荐）
-1. 前往 [GitHub Releases](https://github.com/fzer0x/LocationJoystick_V4/releases) 下载并安装最新版 APK。
+1. 前往 [GitHub Releases](https://github.com/fzer0x/LocationJoystick/releases) 下载并安装最新版 APK。
 2. 打开支持 API 102 的 Xposed 管理器（例如 **Vector**）。
 3. 启用 **Location Joystick** 模块。
 4. 配置模块作用域：
@@ -160,7 +160,7 @@ See the [LICENSE](LICENSE) file for license details.
 6. 打开 **Location Joystick** 并授予所需权限（悬浮窗权限、定位权限）。
 
 #### 方式二：免 Root 模式（模拟定位）
-1. 从 [GitHub Releases](https://github.com/fzer0x/LocationJoystick_V4/releases) 下载并安装 APK。
+1. 从 [GitHub Releases](https://github.com/fzer0x/LocationJoystick/releases) 下载并安装 APK。
 2. 在手机设置中开启 **开发者选项**。
 3. 在 **选择模拟位置信息应用** 中选择 **Location Joystick**。
 4. 打开 **Location Joystick**，在设置中开启 **模拟定位模式** 并授予所需权限。
