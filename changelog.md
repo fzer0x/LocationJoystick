@@ -1,8 +1,12 @@
-# Release Notes — LocationJoystick (v5.0.3)
-
-Targeted precision update following **v5.0.2**, bringing full 3D compass and fused-orientation alignment for Google Maps alongside resilient local-cached app statistics and accurate live chat presence counts.
+# Release Notes — LocationJoystick
 
 ---
+## 🚀 Version 5.0.4
+
+### Startup Diagnostics & One-Tap Scope Activation
+- **One-Tap "Activate All" Scope Request**: Replaced the manual manager redirect in the startup Xposed Hook Diagnostics dialog with an **"Activate All"** action powered by API 102 scope requests, prompting a system notification to enable all missing core scopes automatically.
+- **Live Activation Confirmation & Reboot Notice**: Automatically refreshes hook status badges upon approval, displays an immediate success confirmation banner and toast once all required scopes are active, and highlights an explicit **Full Device Reboot Required** notice whenever System Server is newly activated.
+
 
 ## 🚀 Version 5.0.3
 
@@ -22,6 +26,7 @@ Targeted precision update following **v5.0.2**, bringing full 3D compass and fus
 - **Dependency Updates**: Updated project dependencies to their latest compatible versions.
 - **Xposed Module**: Added the Xposed module description.
 - **Bug Fixes**: Fixed various issues and improved overall stability.
+- ** Targeted precision update following **v5.0.2**, bringing full 3D compass and fused-orientation alignment for Google Maps alongside resilient local-cached app statistics and accurate live chat presence counts.
 
 ---
 
