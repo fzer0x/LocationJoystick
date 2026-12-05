@@ -1,6 +1,27 @@
-# Release Notes — LocationJoystick (v5.0.1)
+# Release Notes — LocationJoystick (v5.0.3)
 
-Precision maintenance and hardening release following **v5.0.0**, focused on full physical & protocol coherence across GNSS/NMEA, Wi-Fi, cellular, and inertial sensors, stricter role-based access control, cleaner privacy boundaries, and real-time telemetry stability.
+Targeted precision update following **v5.0.2**, bringing full 3D compass and fused-orientation alignment for Google Maps alongside resilient local-cached app statistics and accurate live chat presence counts.
+
+---
+
+## 🚀 Version 5.0.3
+
+### Google Maps Compass & Fused Orientation Alignment
+- **Full 3D Sensor-Fusion Coherence**: Coupled gravity, accelerometer base tilt, calibrated & uncalibrated magnetometers, and calibrated & uncalibrated gyroscopes into a single physically consistent 3D orientation frame so Google Maps' blue-dot heading cone reliably tracks the live movement direction.
+- **Fused Orientation & Android 13+ Heading Support**: Added direct alignment for Google Play Services fused orientation streams and native Android 13+ heading sensors, plus automatic resolution for sensors registered prior to module initialization.
+
+### Community Statistics & Live Chat Presence
+- **Resilient About Statistics**: Switched statistics loading to direct public presence aggregation with graceful fallbacks for all user roles and local caching, preventing `—` placeholders during offline states or backend quota limits.
+- **Accurate Live Online Counter**: Resolved a startup ordering issue and duplicate listener registration in Chat so presence is updated before querying active users and signed-in users reliably see live online counts instead of `0 Online`.
+
+---
+
+## 🚀 Version 5.0.2
+
+- **Security Improvements**: Enhanced application security and hardening.
+- **Dependency Updates**: Updated project dependencies to their latest compatible versions.
+- **Xposed Module**: Added the Xposed module description.
+- **Bug Fixes**: Fixed various issues and improved overall stability.
 
 ---
 
